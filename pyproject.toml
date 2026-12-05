@@ -44,13 +44,13 @@ sensors = [
   "xiaomi-ble>=1.16,<2",
 ]
 cloud = ["tinytuya>=1.17,<2"]
-web = ["Flask>=3.1,<4", "Authlib>=1.6,<2", "ldap3>=2.9,<3", "cryptography>=49,<51"]
+web = ["Flask>=3.1,<4", "Authlib>=1.6,<2", "ldap3>=2.9,<3", "cryptography>=49,<52"]
 all = [
   "airthings-ble>=1.2,<2", "bthome-ble>=3.24,<4", "govee-ble>=1.4,<2",
   "inkbird-ble>=1.7,<2", "mopeka-iot-ble>=1,<2", "qingping-ble>=1.1,<2",
   "ruuvitag-sensor>=4.1,<5", "sensorpush-ble>=1.9,<2", "thermopro-ble>=1.1,<2",
   "tinytuya>=1.17,<2", "xiaomi-ble>=1.16,<2",
-  "Flask>=3.1,<4", "Authlib>=1.6,<2", "ldap3>=2.9,<3", "cryptography>=49,<51",
+  "Flask>=3.1,<4", "Authlib>=1.6,<2", "ldap3>=2.9,<3", "cryptography>=49,<52",
 ]
 dev = [
   "bandit[toml]>=1.8,<2",
